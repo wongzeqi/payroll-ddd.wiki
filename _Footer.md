@@ -1,1 +1,1 @@
-aaa
+![risk.new.useType](risk.new.useType)
